@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Semana 3 - Página Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Mi Página Web - Semana 3</h1>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#informacion">Información</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="informacion">
+            <h2>Información Principal</h2>
+            <p>Esta es una página creada para practicar etiquetas semánticas de <strong>HTML5</strong> y su organización profesional.
+                También se usará <em>CSS</em> para estilos básicos.</p>
+
+            <article>
+                <h3>Artículo de Ejemplo</h3>
+                <p>Aquí demostramos el uso de <strong>section</strong> y <strong>article</strong> en una estructura semántica.</p>
+            </article>
+        </section>
+
+        <!-- MULTIMEDIA CORREGIDO -->
+        <section id="multimedia">
+            <h2>Multimedia</h2>
+
+            <h3>Imagen</h3>
+            <img src="assets/perfil.jpg" alt="Foto de perfil" width="250">
+
+            <h3>Video</h3>
+            <video width="320" controls>
+                <source src="assets/Video de WhatsApp 2025-12-09 a las 01.07.41_4a4c3bdc.mp4" type="video/mp4">
+                Tu navegador no soporta videos HTML5.
+            </video>
+        </section>
+
+        <section id="listas">
+            <h2>Listas</h2>
+            <h3>Lista Ordenada</h3>
+            <ol>
+                <li>Primer punto</li>
+                <li>Segundo punto</li>
+                <li>Tercer punto</li>
+            </ol>
+
+            <h3>Lista Desordenada</h3>
+            <ul>
+                <li>Azul</li>
+                <li>Verde</li>
+                <li>Rojo</li>
+            </ul>
+        </section>
+
+        <section id="tabla">
+            <h2>Tabla de Información</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Nombre</th>
+                        <th>Rol</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Carlos</td>
+                        <td>Estudiante</td>
+                    </tr>
+                    <tr>
+                        <td>María</td>
+                        <td>Docente</td>
+                    </tr>
+                    <tr>
+                        <td>Ana</td>
+                        <td>Administrativa</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="formulario">
+            <h2>Formulario</h2>
+            <form>
+                <label>Nombre:</label>
+                <input type="text" required>
+
+                <label>Email:</label>
+                <input type="email" required>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <section id="enlace">
+            <h2>Enlace Externo</h2>
+            <p>Visita el sitio de la UEA:
+                <a href="https://www.uea.edu.ec/" target="_blank">Página Oficial de la UEA</a>
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 - Página desarrollada por Clinton</p>
+    </footer>
+
+</body>
+
+</html>
+
